@@ -1,0 +1,11 @@
+[project]
+name = "locationclause"
+version = "0.1.0"
+description = "老厂房摄制许可会话问答"
+requires-python = ">=3.11"
+dependencies = []
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-p no:cacheprovider"

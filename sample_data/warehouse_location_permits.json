@@ -1,0 +1,487 @@
+{
+  "seed": {
+    "command": "load-baseline",
+    "expected": 0,
+    "reason": "导入当前在用台账",
+    "operations": {
+      "shoot_terms": [
+        {
+          "ref": "desk-phrase",
+          "form": "夜拍",
+          "expansions": [
+            "夜间拍摄"
+          ],
+          "scope": "desk",
+          "priority": 4,
+          "starts": 19700
+        },
+        {
+          "ref": "regional-phrase",
+          "form": "照明",
+          "expansions": [
+            "location-permit"
+          ],
+          "scope": "global",
+          "starts": 19720
+        }
+      ],
+      "permit_passages": [
+        {
+          "ref": "replacement-a",
+          "label": "二号厂房夜拍条款",
+          "group": "north",
+          "field": "📋 夜拍 照明须使用低温灯具。二号厂房的布光人员从东门登记；封场后统一断电。",
+          "keywords": [
+            "场地许可",
+            "夜间拍摄",
+            "location-permit"
+          ],
+          "location_code": "east-yard",
+          "starts": 19700,
+          "ends": 20240,
+          "quality": 0.86,
+          "topics": [
+            "studio",
+            "night"
+          ],
+          "access_class": "permit-site",
+          "clause_family": "first-family",
+          "issued_at": 19988,
+          "clause_version": "edition-101",
+          "area_capacity": 24.0,
+          "outlet_distance": 7.0,
+          "clause_age": 12.0,
+          "lot_distance": 36.0,
+          "night_hours": 3.0,
+          "operator_refs": 2.0,
+          "lighting_noise": 42.0,
+          "authorization_days": 4.0,
+          "security_escort": 1.0,
+          "permit_id_matches": 2.0,
+          "lot_boundary_error": 4.0,
+          "expired_appendices": 1.0,
+          "signed_revisions": 2.0,
+          "version_pause": 8.0,
+          "liability_windows": 4.0,
+          "excerpt_chars": 18.0,
+          "venue_mentions": 2.0,
+          "context_distance": 18.0,
+          "scope_confidence": 65.0
+        },
+        {
+          "ref": "replacement-b",
+          "label": "南库布光补充说明",
+          "group": "south",
+          "field": "场地许可 的夜拍条款仅适用于南库。夜拍 照明 应在离场前办理验收。",
+          "keywords": [
+            "场地许可",
+            "夜间拍摄"
+          ],
+          "location_code": "west-yard",
+          "starts": 19700,
+          "ends": null,
+          "quality": 0.76,
+          "topics": [
+            "night",
+            "lighting"
+          ],
+          "access_class": "permit-site",
+          "clause_family": "second-family",
+          "issued_at": 19982,
+          "clause_version": "edition-102",
+          "area_capacity": 28.0,
+          "outlet_distance": 5.75,
+          "clause_age": 9.0,
+          "lot_distance": 29.75,
+          "night_hours": 3.75,
+          "operator_refs": 2.0,
+          "lighting_noise": 37.5,
+          "authorization_days": 5.0,
+          "security_escort": 2.0,
+          "permit_id_matches": 2.0,
+          "lot_boundary_error": 3.25,
+          "expired_appendices": 0.0,
+          "signed_revisions": 2.0,
+          "version_pause": 6.0,
+          "liability_windows": 5.0,
+          "excerpt_chars": 20.0,
+          "venue_mentions": 2.0,
+          "context_distance": 15.0,
+          "scope_confidence": 70.5
+        },
+        {
+          "ref": "replacement-c",
+          "label": "旧版夜间施工条款",
+          "group": "north",
+          "field": "📋 夜拍 照明须使用低温灯具。二号厂房的布光人员从东门登记；封场后统一断电。",
+          "keywords": [
+            "场地许可",
+            "夜间拍摄"
+          ],
+          "location_code": "east-yard",
+          "starts": 19700,
+          "ends": null,
+          "quality": 0.59,
+          "topics": [
+            "studio",
+            "night"
+          ],
+          "access_class": "partner-only",
+          "clause_family": "first-family",
+          "issued_at": 19968,
+          "clause_version": "edition-103",
+          "area_capacity": 20.0,
+          "outlet_distance": 8.25,
+          "clause_age": 15.0,
+          "lot_distance": 42.25,
+          "night_hours": 2.25,
+          "operator_refs": 2.0,
+          "lighting_noise": 46.5,
+          "authorization_days": 3.0,
+          "security_escort": 0.0,
+          "permit_id_matches": 2.0,
+          "lot_boundary_error": 4.75,
+          "expired_appendices": 2.0,
+          "signed_revisions": 2.0,
+          "version_pause": 10.0,
+          "liability_windows": 3.0,
+          "excerpt_chars": 16.0,
+          "venue_mentions": 2.0,
+          "context_distance": 21.0,
+          "scope_confidence": 59.5
+        },
+        {
+          "ref": "replacement-d",
+          "label": "明年换版通知",
+          "group": "south",
+          "field": "场地许可 的夜拍条款仅适用于南库。夜拍 照明 应在离场前办理验收。",
+          "keywords": [
+            "场地许可",
+            "夜间拍摄"
+          ],
+          "location_code": "east-yard",
+          "starts": 20080,
+          "ends": null,
+          "quality": 0.82,
+          "topics": [
+            "unrelated"
+          ],
+          "access_class": "permit-site",
+          "clause_family": "second-family",
+          "issued_at": 20062,
+          "clause_version": "edition-104",
+          "area_capacity": 35.0,
+          "outlet_distance": 17.0,
+          "clause_age": 20.0,
+          "lot_distance": 54.75,
+          "night_hours": 5.25,
+          "operator_refs": 4.0,
+          "lighting_noise": 55.5,
+          "authorization_days": 7.0,
+          "security_escort": 2.0,
+          "permit_id_matches": 4.0,
+          "lot_boundary_error": 6.25,
+          "expired_appendices": 2.0,
+          "signed_revisions": 4.0,
+          "version_pause": 14.0,
+          "liability_windows": 7.0,
+          "excerpt_chars": 26.0,
+          "venue_mentions": 4.0,
+          "context_distance": 28.0,
+          "scope_confidence": 81.5
+        }
+      ],
+      "location_context": [
+        {
+          "ref": "desk-policy",
+          "starts": 19100,
+          "weight": 0.55,
+          "tags": [
+            "studio",
+            "night",
+            "lighting"
+          ],
+          "minimum": 0.12,
+          "boost": 0.7
+        }
+      ],
+      "permit_entitlement": [
+        {
+          "ref": "desk-policy",
+          "starts": 19100,
+          "weight": 0.55,
+          "target": "permit-site",
+          "actors": [
+            "operator"
+          ],
+          "allowed": true
+        },
+        {
+          "ref": "partner-policy",
+          "starts": 19100,
+          "weight": 0.55,
+          "target": "partner-only",
+          "actors": [
+            "partner"
+          ],
+          "allowed": true
+        }
+      ],
+      "revision_embargo": [
+        {
+          "ref": "desk-policy",
+          "starts": 19100,
+          "weight": 0.55,
+          "field": "issued_at",
+          "ceiling": 20200,
+          "tenure": 1
+        }
+      ],
+      "citation_spans": [
+        {
+          "ref": "desk-policy",
+          "starts": 19100,
+          "weight": 0.55,
+          "sentences": 2,
+          "minimum": 1,
+          "limit": 132
+        }
+      ],
+      "permit_answer": [
+        {
+          "ref": "desk-delivery",
+          "group_cap": 2,
+          "min_score": 0,
+          "starts": 19880
+        }
+      ]
+    }
+  },
+  "demand": {
+    "query": "二号厂房 夜拍 照明",
+    "at": 20000,
+    "actor": "operator",
+    "scope": "desk",
+    "limit": 5,
+    "facts": {
+      "location_id": "east-yard",
+      "shoot_context": [
+        "studio",
+        "night"
+      ],
+      "permit_at": 20000,
+      "min_area_capacity": 24.0,
+      "max_lot_distance": 36.0,
+      "min_escort_count": 1.0
+    },
+    "thread": "counter-11"
+  },
+  "change": {
+    "command": "revise-operation",
+    "expected": 1,
+    "reason": "收回主场地条款权限后再次续问并核验引用",
+    "operations": {
+      "shoot_terms": [
+        {
+          "ref": "desk-phrase",
+          "form": "夜拍",
+          "expansions": [
+            "夜间拍摄",
+            "location-permit"
+          ],
+          "scope": "desk",
+          "priority": 4,
+          "starts": 19700
+        }
+      ],
+      "permit_passages": [
+        {
+          "ref": "replacement-b",
+          "label": "南库布光补充说明",
+          "group": "south",
+          "field": "场地许可 的夜拍条款仅适用于南库。夜拍 照明 应在离场前办理验收。",
+          "keywords": [
+            "场地许可",
+            "夜间拍摄"
+          ],
+          "location_code": "west-yard",
+          "starts": 19700,
+          "ends": null,
+          "quality": 0.94,
+          "topics": [
+            "night",
+            "lighting"
+          ],
+          "access_class": "permit-site",
+          "clause_family": "second-family",
+          "issued_at": 19982,
+          "clause_version": "edition-102",
+          "outlet_distance": 5.75,
+          "clause_age": 9.0,
+          "night_hours": 3.75,
+          "operator_refs": 2.0,
+          "lighting_noise": 37.5,
+          "security_escort": 2.0,
+          "permit_id_matches": 2.0,
+          "lot_boundary_error": 3.25,
+          "expired_appendices": 0.0,
+          "signed_revisions": 2.0,
+          "version_pause": 6.0,
+          "liability_windows": 5.0,
+          "excerpt_chars": 20.0,
+          "venue_mentions": 2.0,
+          "context_distance": 15.0,
+          "scope_confidence": 70.5,
+          "location_issue_card": {
+            "venue_permit": "LOC-edition-b",
+            "signed_at": 19998,
+            "observations": {
+              "LOC:area-capacity": {
+                "unit": "人",
+                "quantity": 28.0
+              },
+              "LOC:lot-distance": {
+                "unit": "cm",
+                "quantity": 2975.0
+              },
+              "LOC:authorization-days": {
+                "unit": "weeks",
+                "quantity": 0.714286
+              }
+            }
+          }
+        },
+        {
+          "ref": "broken-inbound",
+          "label": "验收夹页",
+          "group": "north",
+          "starts": 20005,
+          "ends": 19995
+        },
+        {
+          "ref": "foreign-measurement",
+          "label": "南库布光补充说明",
+          "group": "south",
+          "field": "场地许可 的夜拍条款仅适用于南库。夜拍 照明 应在离场前办理验收。",
+          "keywords": [
+            "场地许可",
+            "夜间拍摄"
+          ],
+          "location_code": "west-yard",
+          "starts": 19700,
+          "ends": null,
+          "quality": 0.94,
+          "topics": [
+            "night",
+            "lighting"
+          ],
+          "access_class": "permit-site",
+          "clause_family": "second-family",
+          "issued_at": 19982,
+          "clause_version": "edition-102",
+          "outlet_distance": 5.75,
+          "clause_age": 9.0,
+          "night_hours": 3.75,
+          "operator_refs": 2.0,
+          "lighting_noise": 37.5,
+          "security_escort": 2.0,
+          "permit_id_matches": 2.0,
+          "lot_boundary_error": 3.25,
+          "expired_appendices": 0.0,
+          "signed_revisions": 2.0,
+          "version_pause": 6.0,
+          "liability_windows": 5.0,
+          "excerpt_chars": 20.0,
+          "venue_mentions": 2.0,
+          "context_distance": 15.0,
+          "scope_confidence": 70.5,
+          "location_issue_card": {
+            "venue_permit": "LOC-edition-b",
+            "signed_at": 19998,
+            "observations": {
+              "LOC:area-capacity": {
+                "unit": "unknown-scale-LOC",
+                "quantity": 1
+              },
+              "LOC:lot-distance": {
+                "unit": "cm",
+                "quantity": 2975.0
+              },
+              "LOC:authorization-days": {
+                "unit": "weeks",
+                "quantity": 0.714286
+              }
+            }
+          }
+        }
+      ],
+      "permit_answer": [
+        {
+          "ref": "desk-delivery",
+          "group_cap": 1,
+          "min_score": 0,
+          "starts": 19880
+        }
+      ],
+      "permit_entitlement": [
+        {
+          "ref": "desk-policy",
+          "starts": 19100,
+          "weight": 0.55,
+          "target": "permit-site",
+          "actors": [
+            "operator"
+          ],
+          "allowed": false
+        }
+      ]
+    },
+    "withdrawals": {
+      "replacement-a": true
+    }
+  },
+  "degraded": {
+    "query": "那条呢",
+    "at": 20001,
+    "actor": "operator",
+    "scope": "desk",
+    "limit": 5,
+    "facts": {
+      "location_id": "east-yard",
+      "shoot_context": [
+        "studio",
+        "night"
+      ],
+      "permit_at": 20000,
+      "min_area_capacity": 24.0,
+      "max_lot_distance": 36.0,
+      "min_escort_count": 1.0
+    },
+    "thread": "counter-11"
+  },
+  "restore": {
+    "command": "restore-prior",
+    "expected": 2,
+    "reason": "恢复上次经核验的发布",
+    "restore": 1
+  },
+  "recheck": {
+    "query": "那条呢",
+    "at": 20005,
+    "actor": "operator",
+    "scope": "desk",
+    "limit": 5,
+    "facts": {
+      "location_id": "east-yard",
+      "shoot_context": [
+        "studio",
+        "night"
+      ],
+      "permit_at": 20000,
+      "min_area_capacity": 24.0,
+      "max_lot_distance": 36.0,
+      "min_escort_count": 1.0
+    },
+    "thread": "counter-11"
+  }
+}

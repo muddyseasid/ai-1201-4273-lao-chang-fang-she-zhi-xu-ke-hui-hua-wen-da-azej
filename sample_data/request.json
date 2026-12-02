@@ -1,0 +1,19 @@
+{
+  "query": "二号厂房 夜拍 照明",
+  "at": 20000,
+  "actor": "operator",
+  "scope": "desk",
+  "limit": 5,
+  "facts": {
+    "location_id": "east-yard",
+    "shoot_context": [
+      "studio",
+      "night"
+    ],
+    "permit_at": 20000,
+    "min_area_capacity": 24.0,
+    "max_lot_distance": 36.0,
+    "min_escort_count": 1.0
+  },
+  "thread": "counter-11"
+}
